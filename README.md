@@ -145,6 +145,20 @@ npm run lint       # Run Expo linting
 - [Seed Workflow](nutri-health-api/data/README-seed-workflow.md)
 - [Pair Programming Document](PAIR_PROGRAMMING.md)
 
+## Known Limitations
+
+Please be aware of the following limitations when using Nutriheros:
+
+- **AI Recognition Accuracy**: The food image recognition feature uses AI models that may not always accurately identify all food items. Factors such as lighting conditions, image quality, food presentation, and similar-looking foods can affect recognition accuracy. Always verify the identified food information.
+
+- **Food Availability**: The healthier food alternatives and recommendations provided by the app are suggestions only. Actual food availability may vary depending on your location, local stores, seasonal products, and individual circumstances. The app cannot guarantee that all recommended foods will be accessible to every user.
+
+- **Not Medical Advice**: The nutrition information, health assessments, and food recommendations provided by Nutriheros are for educational and informational purposes only. They should not replace professional medical advice, diagnosis, or treatment. Always consult with a qualified healthcare provider, pediatrician, or registered dietitian for specific dietary concerns, allergies, medical conditions, or personalized nutrition guidance for children.
+
+- **Age Appropriateness**: This app is designed specifically for children aged 7-12 with parental supervision. Younger children may require additional assistance, and older users may find the content too simplified.
+
+- **Language and Cultural Context**: The app's food database and recommendations may be more accurate for certain cuisines and cultural contexts. Foods from underrepresented culinary traditions may have less precise nutritional assessments.
+
 ## Project Purpose
 
 Nutriheros aims to make nutrition education more approachable for children by combining practical food analysis with playful learning. Instead of presenting nutrition as complex medical information, the app uses simple language, visual feedback, goals, rewards, and interactive activities to help children understand food choices and develop healthier habits over time.
